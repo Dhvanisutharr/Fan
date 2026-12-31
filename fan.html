@@ -1,0 +1,46 @@
+<html>
+<head>
+<style>
+#fan {
+    width: 200px;
+    height: 200px;
+}
+
+@keyframes spin {
+    100% { transform: rotate(360deg); }
+}
+</style>
+</head>
+<body>
+<img id="fan" src="fan.jpeg">
+<br><br>
+
+<button onclick="fanon()">ON</button>
+<button onclick="fanoff()">OFF</button>
+<button onclick="speed(1)">1</button>
+<button onclick="speed(2)">2</button>
+<button onclick="speed(3)">3</button>
+
+<script>
+function fanon() {
+    fan.style.animation = "spin 3s linear infinite";
+}
+
+function fanoff() {
+    fan.style.animation = "none";
+}
+
+function speed(s) {
+    if(s == 1) {
+        fan.style.animationDuration = "3s";
+    }
+    else if(s == 2) {
+        fan.style.animationDuration = "2s";
+    }
+    else {
+        fan.style.animationDuration = "1s";
+    }
+}
+</script>
+
+
